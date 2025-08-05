@@ -98,3 +98,33 @@ On the next page, where it asks how you want to analyze your repository, select 
 ![Locally](images/locally.png)
 
 In the next step, you will generate a token for your project.
+
+## Step 5: Generate SonarQube Scanner Token
+
+Before you can scan your code, you will need to generate a token. You can generate a token on the Analyze your project page at the Provide a token step.
+
+Click the Generate button.
+
+![Token](images/token.png)
+
+Next, you will see the token that has been generated. You want to highlight the token text, copy it, and then paste it in a safe place. You will need it later to submit your scans.
+
+Then click the Continue button.
+
+![Continue](images/continue.png)
+
+This will take you to a page where you will need to answer some questions about your project’s configuration, such as the language and the operating system (OS) used.
+
+![Config](images/config.png)
+
+For the selections, you must choose:
+
+1. Other, (for JS, TS, Go, Python. PHP, …)
+2. Linux
+3. Copy
+
+#### Important!
+
+It is very important to copy this command to a safe place! You will see the command that is generated so that you can run the scanner on your code. This command is unique to your project.
+
+Make sure that you save that command somewhere since you will be needing it in a future step!
