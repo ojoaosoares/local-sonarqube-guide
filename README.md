@@ -52,3 +52,20 @@ After that, use the following command to see if the two containers are up and ru
 ```bash
 docker ps
 ```
+
+## Step 3: Log in to SonarQube
+
+Once you've confirmed that the SonarQube server container is running and port 9000 is properly exposed, the web interface will be accessible at:
+
+```bash
+http://localhost:9000
+```
+
+Use the default credentials to log in:
+
+- Username: admin
+- Password: admin
+
+On first login, you will be prompted to change the admin password. Make sure to choose a secure one and store it safely.
+
+Once you have finished resetting the password, you will be directed to the home page of SonarQube.
