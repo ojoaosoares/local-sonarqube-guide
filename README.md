@@ -128,3 +128,41 @@ For the selections, you must choose:
 It is very important to copy this command to a safe place! You will see the command that is generated so that you can run the scanner on your code. This command is unique to your project.
 
 Make sure that you save that command somewhere since you will be needing it in a future step!
+
+## Step 6: Ready the SonarQube Scanner
+
+It’s important to understand that the SonarQube server (which stores scan results and provides a UI) is separate from the SonarQube scanner (which performs the actual code analysis).
+
+So far, you’ve:
+
+- Created a PostgreSQL database for storing analysis results.
+- Provisioned a SonarQube server (via Docker) to serve the web UI.
+
+To get the SonarQube scanner to work, you can either install it locally or pull its docker image and run its docker container. In this tutorial, you will be pulling the docker image and running its docker container.
+
+Pull the Docker image to have it available locally:
+
+```bash
+docker pull sonarsource/sonar-scanner-cli
+```
+
+> **Note:** If you skip this step, Docker will automatically download the image the first time you run the scanner. Pre-pulling saves time later.
+
+For convenience, create an alias to simplify running the scanner:
+
+```bash
+alias sonar-scanner='docker run --rm -v "$(pwd):/usr/src" sonarsource/sonar-scanner-cli'
+```
+
+#### Explanation
+
+```bash
+    --rm: Automatically removes the container after it exits.
+    -v "$(pwd):/usr/src": Mounts your current directory into the container at /usr/src.
+    # This is where the scanner expects your source code to be.
+    # You can use this alias on your local machine as well for seamless usage.
+```
+
+Now You're Ready to Scan!!!
+
+Any arguments passed to sonar-scanner will be forwarded to the Docker container, allowing you to run SonarQube scans as if the tool was installed locally.
