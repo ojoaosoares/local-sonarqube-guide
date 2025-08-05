@@ -20,3 +20,35 @@ docker run --name postgres  \
     --network sqnet \
     -d postgres
 ```
+
+## STEP 2: Setup SonarQube server
+
+Now that the PostgreSQL database is running, let's start the SonarQube server and connect it to the database using a Docker container to avoid installing all the Java dependencies.
+
+Use the following docker run command to run a SonarQube docker container on port 9000:
+
+```bash
+docker run -d \
+  --name sonarqube \
+  -p 9000:9000 \
+  -e sonar.jdbc.url=jdbc:postgresql://postgres/postgres \
+  -e sonar.jdbc.username=root \
+  -e sonar.jdbc.password=Test12345 \
+  --network sqnet \
+  sonarqube
+```
+
+#### Explanation of Parameters
+
+```bash
+-e: Sets environment variables:
+    sonar.jdbc.url: URL of the PostgreSQL database.
+    sonar.jdbc.username: Database username.
+    sonar.jdbc.password: Database password.
+```
+
+After that, use the following command to see if the two containers are up and running:
+
+```bash
+docker ps
+```
