@@ -186,3 +186,52 @@ To run the scaner:
 - Paste your own command from SonarQube that you generated in Step 5. Your command has all of the parameters, including the project token, to allow the scan to work. Do not use the example code above.
 
 - Once you hit enter, the scanner starts a static analysis in your current project directory and will run for a while.
+
+
+## Step 8: Exploring and Using the SonarQube UI
+
+Once your code has been scanned by the SonarQube scanner, you can analyze the results in the SonarQube web UI.
+
+#### What You Can Do in the SonarQube UI
+
+##### View Overall Scan Results
+
+- See a summary of your code’s quality status.
+- Identify if the project passed or has issues.
+- Click the “Launch SonarQube UI in Browser” button to open the report.
+
+##### Investigate Security Hotspots
+
+- Click on the number next to "Security Hotspots" to view detailed info.
+
+![Hotspot](images/hotspot.png)
+
+- SonarQube will guide you through four tabs:
+
+| Tab Name            | Description                                                                 |
+|---------------------|------------------------------------------------------------------------------|
+| Where is the risk?  | Shows the exact line or section of code with a potential security issue.    |
+| What’s the risk?    | Explains the nature of the security vulnerability.                          |
+| Assess the risk     | Helps determine how serious or exploitable the issue is.                    |
+| How can I fix it?   | Provides concrete guidance and code examples to resolve the issue.          |
+
+![Tables](images/tables.png)
+
+
+## Congratulations!
+
+You’ve successfully set up SonarQube with PostgreSQL, run your first code analysis, and explored the results in the SonarQube UI.
+
+
+## What’s Next?
+
+- Apply the insights from the scan to improve your code quality and security.
+- Integrate SonarQube scanning into your CI/CD pipelines for continuous monitoring.
+- Explore advanced SonarQube features like custom quality gates, branch analysis, and pull request decoration.
+- Keep your SonarQube server and scanner up to date to benefit from the latest improvements.
+
+## Thank You for Following Along!
+
+If you have any questions or want to share feedback, feel free to open an issue or reach out.
+
+Happy coding!
