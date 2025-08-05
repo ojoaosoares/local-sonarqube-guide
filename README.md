@@ -166,3 +166,23 @@ alias sonar-scanner='docker run --rm -v "$(pwd):/usr/src" sonarsource/sonar-scan
 Now You're Ready to Scan!!!
 
 Any arguments passed to sonar-scanner will be forwarded to the Docker container, allowing you to run SonarQube scans as if the tool was installed locally.
+
+## Step 7: Running the Scanner
+
+You now have everything you need to conduct a static analysis on the code. In the terminal, run the command you saved from “Step 5: Generate SonarQube Token.” It should look similar to the following:
+
+
+```bash
+### THIS IS AN EXAMPLE ONLY ### DO NOT PASTE THIS ###
+    sonar-scanner \
+       -Dsonar.projectKey=temp \
+       -Dsonar.sources=. \
+       -Dsonar.host.url=https://{YOUR SONARQUBE URL} \
+       -Dsonar.login={YOUR PROJECT TOKEN}
+```            
+
+To run the scaner:
+
+- Paste your own command from SonarQube that you generated in Step 5. Your command has all of the parameters, including the project token, to allow the scan to work. Do not use the example code above.
+
+- Once you hit enter, the scanner starts a static analysis in your current project directory and will run for a while.
