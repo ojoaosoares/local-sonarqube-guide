@@ -69,3 +69,32 @@ Use the default credentials to log in:
 On first login, you will be prompted to change the admin password. Make sure to choose a secure one and store it safely.
 
 Once you have finished resetting the password, you will be directed to the home page of SonarQube.
+
+## Step 4: Create a SonarQube Project
+
+To run the SonarQube scanner on your code, you will first need to create a project token. There are many ways to create a token, but for this lab you will use the manual setup.
+
+Click on the Manually icon on the bottom left.
+
+![Manually](images/manually.png)
+
+On the next page, create a project by following these steps:
+
+1. Set the project display name to `temp`.
+2. Set the project key to `temp` (this will happen by default).
+3. Ensure the **main branch** is selected.
+4. Press the **Next** button to continue.
+
+> **Note:** If you get an error message, try again.
+
+![Create Project](images/create.png)
+
+Please select Use the global setting and then click on Create project.
+
+![Global settings](images/global.png)
+
+On the next page, where it asks how you want to analyze your repository, select the Locally option.
+
+![Locally](images/locally.png)
+
+In the next step, you will generate a token for your project.
