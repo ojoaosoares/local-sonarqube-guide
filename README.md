@@ -1,3 +1,11 @@
+# Introduction to SonarQube
+
+SonarQube is a powerful open-source platform designed to continuously inspect and analyze code quality and security. It helps developers and teams detect bugs, vulnerabilities, code smells, and duplications early in the development lifecycle.
+
+By integrating SonarQube into your workflow, you gain valuable insights that improve code maintainability, reduce technical debt, and enhance overall software reliability. SonarQube supports multiple programming languages and offers a rich web interface to review detailed analysis reports.
+
+In this tutorial, you will learn how to set up SonarQube with a PostgreSQL database using Docker containers, run code scans using the SonarQube scanner, and interpret the results through the SonarQube UI.
+
 ## STEP 1: Create a PostgreSQL database
 
 While SonarQube can run in a Docker container without an external database, all data is lost when the container is removed. This might be fine for quick development scans, but to keep analysis history over time, it’s best to use an external database — even for local setups.
